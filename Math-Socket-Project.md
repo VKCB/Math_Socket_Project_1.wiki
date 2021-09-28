@@ -10,3 +10,4 @@ El juego contará con un dado numerado del 1 al 4, el cual será el encargado de
 ## Secciones de Código Importantes 
 
 **Generacion de casillas aleatorias**
+![](https://github.com/VKCB/Math_Socket_Project_1/blob/main/WhatsApp%20Image%202021-09-27%20at%2011.40.04%20PM.jpeg)
