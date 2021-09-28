@@ -10,33 +10,3 @@ El juego contará con un dado numerado del 1 al 4, el cual será el encargado de
 ## Secciones de Código Importantes 
 
 **Generacion de casillas aleatorias**
-public void add_randomly(LinkedList lista){
-        int max_challenge = maxsize/2;
-        int max_trampa = maxsize/4;
-        int max_tunel = maxsize/4;
-        int challenge=0;
-        int trampa=0;
-        int tunel=0;
-        for (int i=0; i<maxsize; i++){
-            List<String> types = new ArrayList<>();
-            if(challenge<max_challenge){
-                types.add("challenge");
-            }if(tunel<max_tunel){
-                types.add("tunel");
-            }if (trampa<max_trampa){
-                types.add("trampa");
-            }
-            String new_type = generate_random_s(types);
-            if (new_type == "challenge"){
-                lista.add(new_type);
-                challenge++;
-            }if (new_type == "trampa"){
-                lista.add(new_type);
-                trampa++;
-            }if (new_type == "tunel"){
-                lista.add(new_type);
-                tunel++;
-            }
-        }lista.show();
-        System.out.println(lista.size);
-    }
