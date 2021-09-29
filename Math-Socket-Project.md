@@ -10,7 +10,7 @@ El juego contará con un dado numerado del 1 al 4, el cual será el encargado de
 ## Secciones de Código Importantes 
 
 **Generación de casillas aleatorias**
-![](https://github.com/VKCB/Math_Socket_Project_1/blob/main/WhatsApp%20Image%202021-09-27%20at%2011.40.04%20PM.jpeg)
+![](https://github.com/VKCB/Math_Socket_Project_1/blob/0355c3e0fbaab6716ee2a65d28d28b1d0acb963c/LinkedList.jpeg)
 Esta sección de código lo que realiza es la creación de una lista enlazada donde el orden de las casillas es aleatoria, además añade de forma aleatoria tipos distintos de nodos a la lista enlazada. El limite de la cantidad de nodos de la lista está determinado por el tamaño del tablero.
 
 
@@ -18,5 +18,3 @@ Esta sección de código lo que realiza es la creación de una lista enlazada do
 ![](https://github.com/VKCB/Math_Socket_Project_1/blob/393c8a89fca5346593cec05012cf1d8b1eb6144d/Random.jpeg)
 
 
-**LinkedList**
-![](https://github.com/VKCB/Math_Socket_Project_1/blob/0355c3e0fbaab6716ee2a65d28d28b1d0acb963c/LinkedList.jpeg)
