@@ -5,7 +5,7 @@ El presente proyecto se trata de un juego de mesa multijugador, este tendrá com
 El juego contará con un dado numerado del 1 al 4, el cual será el encargado de decidir de forma aleatoria cuantas casillas avanzará cada jugador, el primer jugador en llegar al final del tablero será el ganador. 
 
 ## Diagrama de Clases 
-
+![](https://github.com/VKCB/Math_Socket_Project_1/blob/b03ca7e1e2182ef3a48620c16e599a3b5273b65b/Diagrama%20de%20clases.jpeg)
 
 ## Secciones de Código Importantes 
 
