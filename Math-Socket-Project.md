@@ -16,3 +16,7 @@ Esta sección de código lo que realiza es la creación de una lista enlazada do
 
 **Método Ramdom**
 ![](https://github.com/VKCB/Math_Socket_Project_1/blob/393c8a89fca5346593cec05012cf1d8b1eb6144d/Random.jpeg)
+
+
+**LinkedList**
+![](https://github.com/VKCB/Math_Socket_Project_1/blob/0355c3e0fbaab6716ee2a65d28d28b1d0acb963c/LinkedList.jpeg)
