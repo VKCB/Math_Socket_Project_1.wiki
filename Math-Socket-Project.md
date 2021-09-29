@@ -12,6 +12,8 @@ El juego contará con un dado numerado del 1 al 4, el cual será el encargado de
 **Generación de casillas aleatorias**
 ![](https://github.com/VKCB/Math_Socket_Project_1/blob/main/WhatsApp%20Image%202021-09-27%20at%2011.40.04%20PM.jpeg)
 Esta sección de código lo que realiza es la creación de una lista enlazada donde el orden de las casillas es aleatoria, además añade de forma aleatoria tipos distintos de nodos a la lista enlazada. El limite de la cantidad de nodos de la lista está determinado por el tamaño del tablero.
+
+
 **Método Ramdom**
 
 El método de añadir ramdom, el cual va a añadir los nodos que recibe
