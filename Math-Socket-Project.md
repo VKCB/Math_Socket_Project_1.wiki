@@ -15,5 +15,5 @@ Esta sección de código lo que realiza es la creación de una lista enlazada do
 
 
 **Método Ramdom**
-https://github.com/VKCB/Math_Socket_Project_1/blob/aa1a9689c33ceaedd275fa27f6d0a1418bb9eafd/Metodo%20random.jpeg 
+Metodo random.jpeg 
 El método de añadir ramdom, el cual va a añadir los nodos que recibe
