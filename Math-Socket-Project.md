@@ -13,6 +13,7 @@ El juego contará con un dado numerado del 1 al 4, el cual será el encargado de
 ![](https://github.com/VKCB/Math_Socket_Project_1/blob/0355c3e0fbaab6716ee2a65d28d28b1d0acb963c/LinkedList.jpeg)
 
 Esta sección de código lo que realiza es la creación de una lista enlazada donde el orden de las casillas es aleatoria, además añade de forma aleatoria tipos distintos de nodos a la lista enlazada. El limite de la cantidad de nodos de la lista está determinado por el tamaño del tablero.
+
 El código se basa en que se crea una lista de string, la cual contiene las palabras challenge, tunel y trampa, esta lo que hace es revisar si no se ha alcanzado el limite de casillas de cierto tipo de nodo y si no se ha alcanzado dicho limite se agrega una palabra elegida por el método random y esto se repite hasta que se alcance el limite de la lista que es este caso es de 16. 
 En caso de que ya se haya utilizado la mayor cantidad de veces de una palabra, el método ramdon se encarga igualmente de asignar los valores a las casillas siguientes pero ya no tomaría en cuenta la palabra que ya esta en su limite de uso.
 
